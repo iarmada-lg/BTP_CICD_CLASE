@@ -7,7 +7,7 @@
             <FlexBox id="fbMain" direction="Column" alignItems="Center" justifyContent="Center" fitContainer="true">
                 <core:Icon id="icoTruck" src="sap-icon://shipping-status" size="5rem" color="#0a6ed1" class="sapUiMediumMarginBottom"/>
                 <Title id="ttlMain" text="El camino a producción" titleStyle="H1"/>
-                <Text id="txtSub" text="Logali Group · Máster SAP BTP · Bloque VIII" class="sapUiTinyMarginTop sapUiMediumMarginBottom"/>
+                <Text id="txtSub" text="Logali Group · Máster SAP BTP · CLASE 10" class="sapUiTinyMarginTop sapUiMediumMarginBottom"/>
                 <HBox id="hbPath" alignItems="Center" class="sapUiMediumMarginBottom">
                     <ObjectStatus id="osDev" text="Development" state="Information" icon="sap-icon://wrench" class="sapMObjectStatusLarge"/>
                     <core:Icon id="icoA1" src="sap-icon://arrow-right" class="sapUiSmallMarginBeginEnd"/>
